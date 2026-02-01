@@ -1,0 +1,13 @@
+/**
+ * Chess Assistant - Minimal Styles
+ * Just the status badge (arrows are SVG, no CSS needed)
+ */
+
+#chess-assist-status {
+  transition: all 0.2s ease;
+}
+
+#chess-assist-status:hover {
+  transform: scale(1.05);
+  box-shadow: 0 4px 15px rgba(0,0,0,0.4);
+}

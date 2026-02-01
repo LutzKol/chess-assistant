@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      width: 300px;
+      padding: 20px;
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      background: #1a1a2e;
+      color: #e0e0e0;
+    }
+
+    .header {
+      text-align: center;
+      margin-bottom: 20px;
+    }
+
+    .header h1 {
+      font-size: 18px;
+      font-weight: 600;
+      background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+    }
+
+    .status {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      padding: 12px 16px;
+      background: rgba(255, 255, 255, 0.05);
+      border-radius: 8px;
+      margin-bottom: 16px;
+    }
+
+    .status-dot {
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+      background: #f87171;
+    }
+
+    .status-dot.connected {
+      background: #4ade80;
+    }
+
+    .status-text {
+      font-size: 13px;
+    }
+
+    .instructions {
+      font-size: 13px;
+      line-height: 1.6;
+      color: #a0a0a0;
+    }
+
+    .instructions p {
+      margin-bottom: 12px;
+    }
+
+    .instructions strong {
+      color: #e0e0e0;
+    }
+
+    .instructions code {
+      display: block;
+      margin: 8px 0;
+      padding: 10px 12px;
+      background: rgba(0, 0, 0, 0.3);
+      border-radius: 6px;
+      font-family: 'SF Mono', Monaco, monospace;
+      font-size: 12px;
+      color: #fbbf24;
+      word-break: break-all;
+    }
+
+    .footer {
+      margin-top: 20px;
+      padding-top: 16px;
+      border-top: 1px solid rgba(255, 255, 255, 0.1);
+      text-align: center;
+      font-size: 11px;
+      color: #666;
+    }
+  </style>
+</head>
+<body>
+  <div class="header">
+    <h1>Chess Assistant</h1>
+  </div>
+
+  <div class="status">
+    <div class="status-dot" id="statusDot"></div>
+    <span class="status-text" id="statusText">Checking backend...</span>
+  </div>
+
+  <div class="instructions">
+    <p><strong>How to use:</strong></p>
+    <p>1. Start the backend server:</p>
+    <code>cd chess-assistant<br>python backend/server.py</code>
+    <p>2. Go to a chess.com game</p>
+    <p>3. Click "Get Advice" in the sidebar</p>
+  </div>
+
+  <div class="footer">
+    Powered by Stockfish + Claude
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>
